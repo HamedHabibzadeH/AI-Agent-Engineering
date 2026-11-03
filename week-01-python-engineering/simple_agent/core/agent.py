@@ -1,6 +1,7 @@
 from tools.base_tool import BaseTool, AddTool, SubtractTool,  MultiplyTool, DivideTool, PowerTool
 from core.models import AgentRecord
 from logging import getLogger
+import time
 
 logger = getLogger(__name__)
 
@@ -8,7 +9,7 @@ logger = getLogger(__name__)
 class SimpleAgent:
     def __init__(self, tools):
         self.tools = {tool.name: tool for tool in tools}
-
+        self.last_execution_time: float | None = None
         self.history = []
 
     def get_tool_descriptions(self, action=None):
@@ -34,8 +35,14 @@ class SimpleAgent:
                 f"Available actions: {list(self.tools.keys())}")
 
         tool = self.tools[action]
-        result = tool.execute(a, b)
-        logger.info("Tool '%s' executed successfully", action)
+        start_time = time.perf_counter()
+        try:
+            result = tool.execute(a, b)
+        finally:
+            execution_time = time.perf_counter() - start_time
+            self.last_execution_time = execution_time
+            logger.info("Tool '%s' executed successfully in %.6f seconds",
+                        action, execution_time)
         record = AgentRecord(
             action=action,
             a=a,
