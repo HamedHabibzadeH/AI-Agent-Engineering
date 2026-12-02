@@ -1,266 +1,28 @@
 # AI Agent Engineering — Progress Tracker
 
-**Last reviewed:** 2026-11-27  
-**Program duration:** 16 weeks  
-**Current position:** Week 02 — Day 01 (Final Practical Assessment Pending)  
-**Next action:** Commit and push the completed Day 01 exercises, then complete the final practical assessment.
+**Last updated:** 2026-12-02  
+**Duration:** 16 weeks / 112 planned days  
+**Current position:** Week 02 — Day 02 (Git delivery pending)  
+**Next lesson:** Week 02 — Day 03 — Prompt Engineering  
+**Learning progress:** 9/112 days (8.0%)
 
-## Progress Tracking Rules
+**Repository:** [AI-Agent-Engineering](https://github.com/HamedHabibzadeH/AI-Agent-Engineering)
 
-- Progress is measured by completed daily topics and verified deliverables, not study hours.
-- The 16-week roadmap in `ROADMAP.md` remains the master curriculum.
-- Debugging sessions and additional exercises must not change the planned learning sequence.
-- Mark tasks completed only after implementation and verification.
-- Update this file after each completed session.
+## 1. Tracking Rules
 
-## Status Legend
-
-- [x] Completed and verified
-- [ ] Pending or not yet verified
-
----
-
-## Week 01 — Python Software Engineering
-
-**Status:** All seven days of technical learning and assessment completed. Final Git delivery verification pending.
-
-**Current milestone:** Technical assessment completed.
-
-### Day 01 — Modules, Imports & Project Structure
-
-- [x] Create the AI-Agent-Engineering repository.
-- [x] Create the SimpleAgent project structure.
-- [x] Implement calculator tools.
-- [x] Organize Python modules and packages.
-- [x] Implement the interactive command loop.
-
-### Day 02 — OOP, Inheritance & Polymorphism
-
-- [x] Implement the `BaseTool` class.
-- [x] Implement tool subclasses.
-- [x] Apply inheritance and polymorphism.
-- [x] Understand abstract behavior using `NotImplementedError`.
-
-### Day 03 — Dependency Injection & Tool Registry
-
-- [x] Inject tool objects into `SimpleAgent`.
-- [x] Implement a dynamic tool registry.
-- [x] Implement tool descriptions and metadata.
-- [x] Verify independent Agent state.
-- [x] Implement calculation history.
-
-### Day 04 — Type Hints, Dataclasses & Clean Code
-
-- [x] Add Python type hints.
-- [x] Create the `AgentRecord` dataclass.
-- [x] Store structured history records.
-- [x] Update history access to use object attributes.
-- [x] Review code readability and organization.
-
-### Day 05 — Exceptions, Logging & pytest
-
-- [x] Understand `raise`, `try` and `except`.
-- [x] Handle division-by-zero errors.
-- [x] Configure Python logging.
-- [x] Install and configure pytest.
-- [x] Write automated calculator tests.
-- [x] Test exception handling with `pytest.raises`.
-- [x] Test history behavior.
-
-### Day 06 — Testing, Refactoring & Git
-
-- [x] Understand behavior-preserving refactoring.
-- [x] Implement pytest fixtures.
-- [x] Understand test isolation.
-- [x] Test multiple operations and history records.
-- [x] Measure tool execution time with `time.perf_counter()`.
-- [x] Initialize `last_execution_time`.
-- [x] Test execution-time tracking.
-- [x] Use `try/finally` to record execution time on failure.
-- [x] Verify that failed operations are not added to history.
-- [x] Run automated tests successfully.
-- [x] Commit and push Day 06 changes to GitHub.
-
-### Day 07 — Final Assessment & Delivery
-
-- [x] Review the complete SimpleAgent architecture.
-- [x] Review and extend automated tests.
-- [x] Verify all five calculator tools.
-- [x] Verify invalid-action and division-by-zero behavior.
-- [x] Verify history and execution-time tracking.
-- [x] Implement parameterized pytest tests.
-- [x] Test tool descriptions and discovery.
-- [x] Run the complete pytest suite successfully.
-- [x] Verify 13 passing tests.
-- [x] Measure code coverage using pytest-cov.
-- [x] Achieve 100% statement coverage for `core/agent.py`.
-- [x] Achieve 95% overall statement coverage.
-- [x] Review code quality and project structure.
-- [x] Identify and remove the legacy `tools/calculator.py` module.
-- [x] Prepare the dedicated SimpleAgent README.
-- [x] Complete the technical assessment of Week 01.
-- [ ] Verify the final Git staging area.
-- [ ] Verify the final Week 01 commit and push.
+- Follow the fixed curriculum in `ROADMAP.md`.
+- Measure progress by completed topics and deliverables, not study hours.
+- Mark each topic and day after completion.
+- Record skipped assessments separately.
+- Update this file and GitHub after each session.
+- Additional exercises and debugging must not change the roadmap.
 
 ---
 
-## Week 02 — LLM Fundamentals & Prompt Engineering
+## 2. Master Roadmap
 
-**Status:** In progress.
-
-**Current milestone:** Day 01 learning and practical exercises completed. Final practical assessment pending.
-
-**Project directory:** `week-02-llm-fundamentals/`
-
-### Day 01 — LLM Architecture & Fundamentals
-
-#### LLM Fundamentals
-
-- [x] Understand the role of LLMs in AI agent architectures.
-- [x] Understand the difference between traditional agents and LLM-based agents.
-- [x] Review the fundamental architecture of large language models.
-- [x] Understand the autoregressive text generation process.
-- [x] Review the roles of tokenization, embeddings and Transformer layers.
-- [x] Understand next-token prediction.
-- [x] Understand the difference between logits and probabilities.
-
-#### Exercise 01 — Next-Token Prediction
-
-**File:** `token_prediction.py`
-
-- [x] Represent token probabilities using Python dictionaries.
-- [x] Calculate the total probability.
-- [x] Identify the token with the highest probability.
-- [x] Implement basic Greedy Decoding.
-- [x] Execute and verify the program.
-
-#### Exercise 02 — Softmax
-
-**File:** `softmax.py`
-
-- [x] Understand the mathematical formulation of Softmax.
-- [x] Convert logits into exponential values.
-- [x] Normalize exponential values into probabilities.
-- [x] Implement Softmax using Python's built-in `math` module.
-- [x] Execute and verify the probability distribution.
-
-#### Exercise 03 — Numerically Stable Softmax
-
-**File:** `stable_softmax.py`
-
-- [x] Understand numerical overflow in exponential calculations.
-- [x] Understand the mathematical equivalence of standard and stable Softmax.
-- [x] Subtract the maximum logit before exponentiation.
-- [x] Implement Softmax as a reusable function.
-- [x] Apply Python type hints.
-- [x] Review function return values.
-- [x] Test the implementation using large logits.
-- [x] Verify that the probability distribution remains unchanged within numerical precision.
-
-#### Exercise 04 — Token Sampling
-
-**File:** `token_sampling.py`
-
-- [x] Understand the difference between Greedy Decoding and Token Sampling.
-- [x] Import the reusable Softmax function.
-- [x] Extract tokens and probability weights from dictionaries.
-- [x] Implement weighted random sampling using `random.choices()`.
-- [x] Review the `if __name__ == "__main__":` pattern.
-- [x] Execute and verify the sampling program.
-
-#### Exercise 05 — Statistical Evaluation of Token Sampling
-
-**File:** `sampling_evaluation.py`
-
-- [x] Understand theoretical and empirical probabilities.
-- [x] Initialize token counters using `dict.fromkeys()`.
-- [x] Implement repeated token sampling.
-- [x] Record token selection frequencies.
-- [x] Calculate empirical probabilities using dictionary comprehension.
-- [x] Compare theoretical and empirical probabilities.
-- [x] Calculate absolute probability errors.
-- [x] Display results using formatted F-strings.
-- [x] Evaluate sampling with 100, 10,000 and 100,000 samples.
-- [x] Understand the Law of Large Numbers.
-
-#### Python Concepts Reviewed
-
-- [x] Dictionaries.
-- [x] Dictionary methods: `keys()`, `values()`, `items()` and `get()`.
-- [x] Dictionary comprehensions.
-- [x] Built-in functions: `max()`, `sum()`, `abs()` and `list()`.
-- [x] Functions and return values.
-- [x] Type hints.
-- [x] Module imports.
-- [x] Code reusability.
-- [x] Main execution guard.
-- [x] Loops and counters.
-- [x] Weighted random sampling.
-- [x] F-string formatting.
-
-#### Final Assessment & Delivery
-
-- [x] Complete the initial conceptual assessment.
-- [x] Review incorrect conceptual answers.
-- [x] Complete corrective exercises on Greedy Decoding and Token Sampling.
-- [x] Correctly distinguish deterministic and probabilistic token selection.
-- [ ] Complete the final practical assessment.
-- [ ] Review and evaluate the final assessment code.
-- [ ] Record the final assessment score.
-- [ ] Commit and push the completed learning exercises.
-- [ ] Commit and push the final assessment deliverables.
-
-**Assessment results:**
-
-- Initial conceptual assessment: 33/50 (66%).
-- Corrective review: Completed.
-- Greedy Decoding and Token Sampling corrective assessment: Passed.
-- Final practical assessment: Pending.
-- Final Day 01 score: Pending.
-
-### Day 02 — Tokenization, Context Window & Temperature
-
-- [ ] Complete planned learning topics.
-- [ ] Complete practical exercises.
-- [ ] Complete daily assessment.
-
-### Day 03 — Prompt Engineering
-
-- [ ] Complete planned learning topics.
-- [ ] Complete practical exercises.
-- [ ] Complete daily assessment.
-
-### Day 04 — LLM API Integration
-
-- [ ] Complete planned learning topics.
-- [ ] Complete practical exercises.
-- [ ] Complete daily assessment.
-
-### Day 05 — Structured Outputs & JSON
-
-- [ ] Complete planned learning topics.
-- [ ] Complete practical exercises.
-- [ ] Complete daily assessment.
-
-### Day 06 — Error Handling & Response Evaluation
-
-- [ ] Complete planned learning topics.
-- [ ] Complete practical exercises.
-- [ ] Complete daily assessment.
-
-### Day 07 — Practical Project & Final Assessment
-
-- [ ] Complete the Week 02 practical project.
-- [ ] Complete the final technical assessment.
-- [ ] Prepare project documentation.
-- [ ] Commit and push final deliverables.
-
----
-
-## Weeks 01–16 — Master Roadmap
-
-- [ ] Week 01 — Python Software Engineering (Technical assessment completed; final Git verification pending)
-- [ ] Week 02 — LLM Fundamentals & Prompt Engineering (In progress)
+- [x] Week 01 — Python Software Engineering
+- [ ] Week 02 — LLM Fundamentals & Prompt Engineering
 - [ ] Week 03 — Tool Calling & Agent Loop
 - [ ] Week 04 — RAG, Embeddings & Memory
 - [ ] Week 05 — OpenAI Agents SDK
@@ -280,210 +42,236 @@
 
 ---
 
-## Project Status
+## 3. Weekly & Daily Progress
 
-**Repository:** https://github.com/HamedHabibzadeH/AI-Agent-Engineering
+### Week 01 — Python Software Engineering
 
-**Development environment:** Windows, VS Code, Python 3.10, pytest, pytest-cov, Git/GitHub
-
-### Project 01 — SimpleAgent
-
+**Learning progress:** 7/7 days — 100%  
+**Project:** SimpleAgent  
 **Directory:** `week-01-python-engineering/simple_agent/`
 
-**Technical status:** Completed.
+- [x] **Day 01 — Modules, Imports & Project Structure**
+  - [x] Repository and project structure
+  - [x] Python modules and packages
+  - [x] Calculator tools
+  - [x] Interactive command loop
 
-**Implemented features:**
+- [x] **Day 02 — OOP, Inheritance & Polymorphism**
+  - [x] Classes and objects
+  - [x] BaseTool and tool subclasses
+  - [x] Inheritance and polymorphism
+  - [x] NotImplementedError
 
-- Modular calculator tools: Add, Subtract, Multiply, Divide, Power
-- Object-oriented tool architecture
-- Inheritance and polymorphism
-- Dependency injection and dynamic tool registry
-- Tool descriptions and discovery
-- Structured execution history with dataclasses
-- Exception handling
-- Logging
-- Execution-time measurement
-- Automated and parameterized pytest tests
+- [x] **Day 03 — Dependency Injection & Tool Registry**
+  - [x] Dependency injection
+  - [x] Dynamic tool registry
+  - [x] Tool descriptions and discovery
+  - [x] Agent state and history
 
-#### Verified Test Results
+- [x] **Day 04 — Type Hints, Dataclasses & Clean Code**
+  - [x] Python type hints
+  - [x] AgentRecord dataclass
+  - [x] Structured history
+  - [x] Code readability
 
-**Date:** 2026-11-04
+- [x] **Day 05 — Exceptions, Logging & pytest**
+  - [x] Exception handling
+  - [x] Logging
+  - [x] pytest fundamentals
+  - [x] Automated tests
 
-**Test command:**
+- [x] **Day 06 — Testing, Refactoring & Git**
+  - [x] Refactoring
+  - [x] pytest fixtures and test isolation
+  - [x] Execution-time measurement
+  - [x] Error and history testing
+  - [x] Git commit and push
 
-`python -m pytest tests/ -q`
+- [x] **Day 07 — Final Assessment & Delivery**
+  - [x] Architecture review
+  - [x] Parameterized tests
+  - [x] Tool discovery tests
+  - [x] Test coverage analysis
+  - [x] Legacy code removal
+  - [x] Project README
+  - [x] Technical assessment
 
-**Result:** 13 passed in 0.04s.
+**Verified results:**
 
-**Coverage command:**
+| Metric                     | Result |
+| -------------------------- | -----: |
+| Passing tests              |  13/13 |
+| Overall statement coverage |    95% |
+| core/agent.py              |   100% |
+| core/models.py             |   100% |
+| tools/base_tool.py         |    88% |
 
-`python -m pytest tests/ -v --cov=core --cov=tools --cov-report=term-missing`
+**Delivery:**
 
-| Module             | Statement Coverage |
-| ------------------ | -----------------: |
-| core/agent.py      |               100% |
-| core/models.py     |               100% |
-| tools/base_tool.py |                88% |
-| Total              |                95% |
+- [x] Technical implementation
+- [x] Project documentation
+- [ ] Final Week 01 Git delivery verification
 
-**Remaining uncovered statements:** 4 statements in `tools/base_tool.py`.
+---
 
-**Technical assessment:** Completed. Automated regression tests pass, and the core agent implementation has full statement coverage. Statement coverage does not guarantee full branch or behavioral coverage.
+### Week 02 — LLM Fundamentals & Prompt Engineering
 
-### Project 02 — LLM Fundamentals
-
+**Learning progress:** 2/7 days — 28.6%  
+**Status:** In progress  
 **Directory:** `week-02-llm-fundamentals/`
 
-**Technical status:** In progress.
+- [x] **Day 01 — LLM Architecture & Fundamentals**
+  - [x] Traditional agents vs. LLM-based agents
+  - [x] LLM architecture and Transformers
+  - [x] Autoregressive text generation
+  - [x] Next-token prediction
+  - [x] Logits and probabilities
+  - [x] Greedy Decoding
+  - [x] Softmax
+  - [x] Numerically stable Softmax
+  - [x] Weighted random sampling
+  - [x] Statistical evaluation
+  - [x] Theoretical vs. empirical probabilities
+  - [x] Conceptual assessment and corrective review
 
-**Completed scripts:**
+  **Implemented files:**
+  - `token_prediction.py`
+  - `softmax.py`
+  - `stable_softmax.py`
+  - `token_sampling.py`
+  - `sampling_evaluation.py`
 
-| File                     | Purpose                         | Status    |
-| ------------------------ | ------------------------------- | --------- |
-| `token_prediction.py`    | Greedy next-token prediction    | Completed |
-| `softmax.py`             | Standard Softmax implementation | Completed |
-| `stable_softmax.py`      | Numerically stable Softmax      | Completed |
-| `token_sampling.py`      | Weighted random token selection | Completed |
-| `sampling_evaluation.py` | Statistical sampling evaluation | Completed |
-| `final_assessment.py`    | Day 01 practical assessment     | Pending   |
+  **Assessment:**
+  - Initial conceptual score: 33/50 (66%)
+  - Corrective assessment: Passed
+  - Final practical assessment: Skipped
+  - Final practical score: Not available
 
-**Implemented features:**
+- [x] **Day 02 — Tokenization, Context Window & Temperature**
+  - [x] Tokenization fundamentals
+  - [x] Vocabulary and token IDs
+  - [x] Encoding and decoding
+  - [x] Real tokenization with tiktoken
+  - [x] Context window
+  - [x] Token budget management
+  - [x] Conversation history truncation
+  - [x] Temperature and probability scaling
+  - [x] Temperature Sampling
+  - [x] Top-k Sampling
+  - [x] Top-p / Nucleus Sampling
+  - [x] Cumulative probability
+  - [x] Probability renormalization
+  - [x] Statistical sampling evaluation
+  - [x] Sampling methods comparison
+  - [x] Dependency management
 
-- Basic next-token prediction.
-- Logit-to-probability conversion.
-- Numerically stable Softmax.
-- Reusable probability calculation functions.
-- Greedy token selection.
-- Weighted random token sampling.
-- Statistical evaluation of token selection.
-- Theoretical and empirical probability comparison.
-- Absolute error calculation.
+  **Implemented files:**
+  - `tokenizer.py`
+  - `real_tokenizer.py`
+  - `context_window.py`
+  - `temperature.py`
+  - `temperature_sampling.py`
+  - `top_k_sampling.py`
+  - `top_p_sampling.py`
+  - `sampling_comparison.py`
+  - `requirements.txt`
 
-**Implementation scope:** These exercises simulate fundamental token selection mechanisms using predefined logits. They do not yet integrate a real LLM or an external LLM API.
+  **Verified results:**
 
-#### Verified Softmax Results
+  | Experiment                   | Result    |
+  | ---------------------------- | --------- |
+  | Token encoding/decoding      | Passed    |
+  | Context budget management    | Passed    |
+  | Temperature Sampling         | Completed |
+  | Top-k Sampling               | Passed    |
+  | Top-p Sampling               | Passed    |
+  | Sampling comparison          | Passed    |
+  | Top-k maximum absolute error | 0.0011    |
+  | Top-p maximum absolute error | 0.0054    |
 
-**Input logits:**
+  **Verification note:** Main execution scenarios completed. Full edge-case testing has not been verified.
 
-| Token  | Logit |
-| ------ | ----: |
-| Paris  |   4.2 |
-| Lyon   |   1.5 |
-| London |  -0.8 |
-| Berlin |   0.3 |
+- [ ] **Day 03 — Prompt Engineering**
+  - [ ] Learning topics
+  - [ ] Practical exercises
+  - [ ] Daily assessment
+  - [ ] Git delivery
 
-**Calculated probabilities:**
+- [ ] **Day 04 — LLM API Integration**
+  - [ ] Learning topics
+  - [ ] Practical exercises
+  - [ ] Daily assessment
+  - [ ] Git delivery
 
-| Token  |  Probability |
-| ------ | -----------: |
-| Paris  | 0.9139219243 |
-| Lyon   | 0.0614205915 |
-| London | 0.0061579575 |
-| Berlin | 0.0184995267 |
+- [ ] **Day 05 — Structured Outputs & JSON**
+  - [ ] Learning topics
+  - [ ] Practical exercises
+  - [ ] Daily assessment
+  - [ ] Git delivery
 
-**Total probability:** 1.0 within floating-point precision.
+- [ ] **Day 06 — Error Handling & Response Evaluation**
+  - [ ] Learning topics
+  - [ ] Practical exercises
+  - [ ] Daily assessment
+  - [ ] Git delivery
 
-**Numerical stability verification:** The stable Softmax implementation was successfully executed using logits shifted by 1000, producing the same probability distribution within numerical precision without overflow.
-
-#### Verified Token Sampling Results
-
-**Number of samples:** 10,000
-
-| Token  | Count | Theoretical | Empirical | Absolute Error |
-| ------ | ----: | ----------: | --------: | -------------: |
-| Paris  |  9116 |      0.9139 |    0.9116 |         0.0023 |
-| Lyon   |   629 |      0.0614 |    0.0629 |         0.0015 |
-| London |    53 |      0.0062 |    0.0053 |         0.0009 |
-| Berlin |   202 |      0.0185 |    0.0202 |         0.0017 |
-| Total  | 10000 |      1.0000 |    1.0000 |              — |
-
-**Verification note:** The Berlin probability and error were calculated from the reported token count.
-
-**Additional experiments:**
-
-- Sampling with 100 observations.
-- Sampling with 10,000 observations.
-- Sampling with 100,000 observations.
-
-The additional experiments were completed and compared by the learner. Their individual numerical outputs were not recorded.
-
-**Conclusion:** The recorded sampling results demonstrate that empirical token selection frequencies are close to the theoretical probability distribution. Individual sampling results vary because of randomness.
+- [ ] **Day 07 — Practical Project & Final Assessment**
+  - [ ] Weekly practical project
+  - [ ] Technical assessment
+  - [ ] Testing and verification
+  - [ ] Project documentation
+  - [ ] Final Git delivery
 
 ---
 
-## Git Status
+## 4. Project Summary
 
-### Week 01
+| Project                                  | Week  | Status      |
+| ---------------------------------------- | ----- | ----------- |
+| SimpleAgent                              | 01    | Completed   |
+| LLM Fundamentals                         | 02    | In progress |
+| Industrial Monitoring Multi-Agent System | 13–15 | Pending     |
 
-- Day 06 changes: committed and pushed.
-- Day 07 technical deliverables: completed locally.
-- Final Day 07 commit and push: verification pending.
-- Dedicated SimpleAgent README: prepared.
-- Legacy `tools/calculator.py`: removed.
-- Coverage-generated `.coverage` file: must remain excluded from version control.
+**Development environment:**
 
-### Week 02
+- Windows / VS Code
+- Python 3.10
+- Git / GitHub
+- pytest / pytest-cov
+- tiktoken
 
-- Day 01 learning exercises: completed locally.
-- Five educational Python scripts: completed.
-- Progress tracker: updated.
-- Day 01 learning exercises commit and push: pending.
-- Day 01 final practical assessment: pending.
-- Final Day 01 delivery: pending.
+**Current implementation scope:** Educational simulations of LLM token selection using predefined logits, plus real tokenization with tiktoken. Real LLM API integration is pending.
 
 ---
 
-## Session Handoff
+## 5. Git Delivery
 
-**Current position:** Week 02 — Day 01, Final Practical Assessment.
+- [x] Week 01 — Day 06 commit and push
+- [ ] Week 01 — Final delivery verification
+- [x] Week 02 — Day 01 local commit
+- [x] Week 02 — Day 02 initial Git checkpoint (learner confirmed)
+- [ ] Verify previous commits on GitHub
+- [ ] Week 02 — Day 02 final commit and push
 
-**Completed milestone:** LLM fundamentals, Softmax, numerical stability, Greedy Decoding, Token Sampling and statistical evaluation.
+**Repository branch:** `main`
 
-**Immediate action:** Commit and push the five completed educational scripts and the updated `PROGRESS.md`.
+---
 
-### Next Session — Final Practical Assessment
+## 6. Session Handoff
 
-**File:** `week-02-llm-fundamentals/final_assessment.py`
+**Last completed lesson:** Week 02 — Day 02
 
-**Input logits:**
+**Immediate action:** Commit and push the final Day 02 scripts and updated progress tracker.
 
-| Token      | Logit |
-| ---------- | ----: |
-| Python     |   3.5 |
-| Java       |   2.1 |
-| C++        |   1.8 |
-| JavaScript |   2.7 |
+**Next lesson:** Week 02 — Day 03 — Prompt Engineering
 
-**Required tasks:**
+**End-of-session checklist:**
 
-1. Import the reusable Softmax function.
-2. Calculate the token probability distribution.
-3. Implement Greedy Decoding.
-4. Perform 5,000 weighted random token selections.
-5. Calculate empirical probabilities.
-6. Calculate absolute probability errors.
-7. Display theoretical probabilities, empirical probabilities and errors in a formatted table.
+- [ ] Mark completed learning topics.
+- [ ] Record exercise and assessment results.
+- [ ] Update daily and weekly progress.
+- [ ] Update the review date.
+- [ ] Specify the next lesson.
+- [ ] Commit and push changes.
 
-**Assessment criteria:**
-
-| Criterion                 | Points |
-| ------------------------- | -----: |
-| Softmax reusability       |      5 |
-| Greedy Decoding           |      5 |
-| Token Sampling            |     10 |
-| Statistical calculations  |     10 |
-| Code readability          |     10 |
-| Code structure and naming |     10 |
-| Total                     |     50 |
-
-**Resume instruction:** Complete the practical assessment independently, submit the code and terminal output for evaluation, record the final score, and commit the final deliverables.
-
-**Next milestone:** Complete Day 01 before starting Day 02 — Tokenization, Context Window & Temperature.
-
-**When finishing a session:**
-
-1. Update completed tasks and verification results.
-2. Update the review date and next action.
-3. Commit and push `PROGRESS.md` to GitHub.
-
-**Curriculum continuity:** The master 16-week roadmap remains unchanged.
+**Curriculum continuity:** The original 16-week roadmap remains unchanged.
