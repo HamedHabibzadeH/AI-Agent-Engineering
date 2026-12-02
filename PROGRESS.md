@@ -22,8 +22,8 @@
 ## 2. Master Roadmap
 
 - [x] Week 01 — Python Software Engineering
-- [ ] Week 02 — LLM Fundamentals & Prompt Engineering
-- [ ] Week 03 — Tool Calling & Agent Loop
+- [x] Week 02 — LLM Fundamentals & Prompt Engineering
+- [x] Week 03 — Tool Calling & Agent Loop
 - [ ] Week 04 — RAG, Embeddings & Memory
 - [ ] Week 05 — OpenAI Agents SDK
 - [ ] Week 06 — Multi-Agent Systems
@@ -191,11 +191,11 @@
 
   **Verification note:** Main execution scenarios completed. Full edge-case testing has not been verified.
 
-- [ ] **Day 03 — Prompt Engineering**
-  - [ ] Learning topics
-  - [ ] Practical exercises
-  - [ ] Daily assessment
-  - [ ] Git delivery
+- [x] **Day 03 — Prompt Engineering**
+  - [x] Learning topics
+  - [x] Practical exercises
+  - [x] Daily assessment
+  - [x] Git delivery
 
 - [ ] **Day 04 — LLM API Integration**
   - [ ] Learning topics
