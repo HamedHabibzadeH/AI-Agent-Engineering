@@ -110,7 +110,6 @@
 
 - [x] Technical implementation
 - [x] Project documentation
-- [ ] Final Week 01 Git delivery verification
 
 ---
 
@@ -198,10 +197,19 @@
   - [x] Git delivery
 
 - [ ] **Day 04 — LLM API Integration**
-  - [ ] Learning topics
-  - [ ] Practical exercises
-  - [ ] Daily assessment
-  - [ ] Git delivery
+  - [x] API Fundamentals
+  - [x] API Key & Authentication
+  - [x] Environment Variables & Security
+  - [x] SDK Integration
+  - [x] First LLM API Request
+  - [x] Response Parsing
+  - [x] Conversation History Integration
+  - [x] Token Usage & API Cost
+  - [x] Practical Integration & Testing
+  - [x] Git Delivery
+
+Project: LLM Engineering Assistant
+Provider: Google Gemini
 
 - [ ] **Day 05 — Structured Outputs & JSON**
   - [ ] Learning topics
