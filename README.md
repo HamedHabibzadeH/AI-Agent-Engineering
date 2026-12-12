@@ -26,55 +26,44 @@ The program follows five principles:
 4. **Progressive complexity:** Move from simple Python agents toward more advanced AI systems.
 5. **Continuous improvement:** Document progress, identify weaknesses, and refine the curriculum.
 
-**Planned duration:** 16 weeks  
-**Estimated commitment:** 20 hours per week  
-**Total planned effort:** Approximately 320 hours
+**Planned duration:** 16 weeks / 112 learning days  
+**Roadmap version:** 2.0 — Job-Oriented (2026-12-13)  
+**Progress tracking:** Completed topics and deliverables, not study hours.
 
 ## 16-Week Roadmap
 
-| Week | Main Focus                                     |
-| ---- | ---------------------------------------------- |
-| 01   | Python Software Engineering, OOP, Git, Testing |
-| 02   | LLM Fundamentals and Prompt Engineering        |
-| 03   | Tool Calling and Agent Loops                   |
-| 04   | RAG, Embeddings, and Memory                    |
-| 05   | OpenAI Agents SDK                              |
-| 06   | Multi-Agent Systems                            |
-| 07   | LangGraph                                      |
-| 08   | MCP, Evaluation, and Human-in-the-Loop         |
-| 09   | FastAPI and Backend Development                |
-| 10   | PostgreSQL and Vector Search                   |
-| 11   | Docker, Deployment, and CI/CD                  |
-| 12   | Security, Testing, and Observability           |
-| 13   | Capstone Project: Planning and Architecture    |
-| 14   | Capstone Project: Implementation               |
-| 15   | Capstone Project: Evaluation and Refinement    |
-| 16   | Capstone Project: Deployment and Portfolio     |
+| Week | Main Focus |
+|---|---|
+| 01 | Python Software Engineering |
+| 02 | LLM Fundamentals & Prompt Engineering |
+| 03 | AI Agents & Agent Frameworks |
+| 04 | RAG, Multi-Agent & MCP |
+| 05 | Production AI Engineering |
+| 06 | Advanced RAG & Memory |
+| 07 | Advanced Multi-Agent & LangGraph |
+| 08 | Advanced MCP & Agent SDKs |
+| 09 | Advanced Backend Engineering |
+| 10 | Local LLM & Model Optimization |
+| 11 | Deployment & DevOps |
+| 12 | Production Quality & LLMOps |
+| 13 | Final Project Architecture & Design |
+| 14 | Final Project Implementation |
+| 15 | Final Project Evaluation & Deployment |
+| 16 | Portfolio, Documentation & Interview Preparation |
+
+Weeks 1–2 preserve the original foundations. Weeks 3–5 accelerate practical agent development, RAG, MCP and production engineering. The Week 5 milestone targets a demonstrable portfolio and interview readiness; later weeks deepen expertise.
 
 For the detailed learning plan, see [ROADMAP.md](ROADMAP.md).
 
 ## Current Progress
 
-**Current phase:** Week 01 — Python Software Engineering
+**Current phase:** Week 02 — Day 05, Structured Outputs & JSON (paused)  
+**Completed:** 11/112 planned days (9.82%).
 
-### Completed
-
-- [x] Created the initial project structure
-- [x] Developed a modular Python SimpleAgent
-- [x] Implemented calculator tools
-- [x] Applied object-oriented programming concepts
-- [x] Implemented inheritance and polymorphism
-- [x] Introduced a shared BaseTool interface
-- [x] Implemented Dependency Injection and a Tool Registry
-- [x] Added tool descriptions and operation history
-- [x] Verified independent agent histories
-
-### Upcoming
-
-- [ ] Python Type Hints
-- [ ] Structured unit testing with pytest
-- [ ] Additional software engineering improvements
-- [ ] Introduction to LLM fundamentals
+- Week 1: SimpleAgent completed; 13 passing tests and 95% statement coverage recorded.
+- Week 2, Days 1–4: LLM foundations, tokenization, prompting and Gemini API integration completed.
+- Current project: Industrial Fault Analyzer — Pydantic schemas and analyzer development.
+- Upcoming: tool-using agents, LangChain/LangGraph, RAG, multi-agent systems, MCP and production deployment.
 
 For ongoing updates, see [PROGRESS.md](PROGRESS.md).
 
@@ -102,16 +91,10 @@ AI-Agent-Engineering/
 ├── README.md
 ├── ROADMAP.md
 ├── PROGRESS.md
-└── week-01-python-engineering/
-    └── simple_agent/
-        ├── main.py
-        ├── core/
-        │   ├── __init__.py
-        │   └── agent.py
-        └── tools/
-            ├── __init__.py
-            ├── base_tool.py
-            └── calculator.py
+├── week-01-python-engineering/
+│   └── simple_agent/
+└── week-02-llm-fundamentals/
+    └── industrial_fault_analyzer/
 ```
 
 ### Running the Project

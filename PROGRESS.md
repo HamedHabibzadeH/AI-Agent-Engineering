@@ -1,10 +1,10 @@
 # AI Agent Engineering — Progress Tracker
 
-**Last updated:** 2026-12-02  
+**Last updated:** 2026-12-13  
 **Duration:** 16 weeks / 112 planned days  
-**Current position:** Week 02 — Day 02 (Git delivery pending)  
-**Next lesson:** Week 02 — Day 03 — Prompt Engineering  
-**Learning progress:** 9/112 days (8.0%)
+**Current position:** Week 02 — Day 05 (paused)  
+**Next lesson:** Resume Week 02 — Day 05 — Structured Outputs & JSON  
+**Learning progress:** 11/112 days (9.82%)
 
 **Repository:** [AI-Agent-Engineering](https://github.com/HamedHabibzadeH/AI-Agent-Engineering)
 
@@ -22,17 +22,17 @@
 ## 2. Master Roadmap
 
 - [x] Week 01 — Python Software Engineering
-- [x] Week 02 — LLM Fundamentals & Prompt Engineering
-- [x] Week 03 — Tool Calling & Agent Loop
-- [ ] Week 04 — RAG, Embeddings & Memory
-- [ ] Week 05 — OpenAI Agents SDK
-- [ ] Week 06 — Multi-Agent Systems
-- [ ] Week 07 — LangGraph
-- [ ] Week 08 — MCP, Evaluation & Human-in-the-Loop
-- [ ] Week 09 — FastAPI
-- [ ] Week 10 — PostgreSQL & Vector Search
-- [ ] Week 11 — Docker, Deployment & CI/CD
-- [ ] Week 12 — Security, Testing & Observability
+- [ ] Week 02 — LLM Fundamentals & Prompt Engineering
+- [ ] Week 03 — AI Agents & Agent Frameworks
+- [ ] Week 04 — RAG, Multi-Agent & MCP
+- [ ] Week 05 — Production AI Engineering
+- [ ] Week 06 — Advanced RAG & Memory
+- [ ] Week 07 — Advanced Multi-Agent & LangGraph
+- [ ] Week 08 — Advanced MCP & Agent SDKs
+- [ ] Week 09 — Advanced Backend Engineering
+- [ ] Week 10 — Local LLM & Model Optimization
+- [ ] Week 11 — Deployment & DevOps
+- [ ] Week 12 — Production Quality & LLMOps
 - [ ] Week 13 — Final Project Architecture & Design
 - [ ] Week 14 — Final Project Implementation
 - [ ] Week 15 — Final Project Evaluation & Deployment
@@ -115,7 +115,7 @@
 
 ### Week 02 — LLM Fundamentals & Prompt Engineering
 
-**Learning progress:** 2/7 days — 28.6%  
+**Learning progress:** 4/7 days — 57.14%  
 **Status:** In progress  
 **Directory:** `week-02-llm-fundamentals/`
 
@@ -193,10 +193,10 @@
 - [x] **Day 03 — Prompt Engineering**
   - [x] Learning topics
   - [x] Practical exercises
-  - [x] Daily assessment
+  - [ ] Final assessment (skipped by learner)
   - [x] Git delivery
 
-- [ ] **Day 04 — LLM API Integration**
+- [x] **Day 04 — LLM API Integration**
   - [x] API Fundamentals
   - [x] API Key & Authentication
   - [x] Environment Variables & Security
@@ -211,11 +211,14 @@
 Project: LLM Engineering Assistant
 Provider: Google Gemini
 
-- [ ] **Day 05 — Structured Outputs & JSON**
-  - [ ] Learning topics
-  - [ ] Practical exercises
-  - [ ] Daily assessment
-  - [ ] Git delivery
+- [ ] **Day 05 — Structured Outputs & JSON (paused)**
+  - [x] Initial SensorData and FaultAnalysis schema design
+  - [x] Package import and module execution resolved (learner confirmed)
+  - [ ] Confirm final schema validation and analyzer constructor implementation
+  - [ ] Implement build_prompt and analyze with structured Gemini output
+  - [ ] Integrate main.py, test and deliver to GitHub
+
+  **Project:** Industrial Fault Analyzer (`week-02-llm-fundamentals/industrial_fault_analyzer/`)
 
 - [ ] **Day 06 — Error Handling & Response Evaluation**
   - [ ] Learning topics
@@ -230,6 +233,42 @@ Provider: Google Gemini
   - [ ] Project documentation
   - [ ] Final Git delivery
 
+### Week 03 — AI Agents & Agent Frameworks
+
+**Project:** Industrial AI Diagnostic Agent
+
+- [ ] Day 01 — Function Calling — tool schemas and execution
+- [ ] Day 02 — Agent Architecture — agent loop, planning, registry, state and stop conditions
+- [ ] Day 03 — LangChain — models, messages, prompts and tools
+- [ ] Day 04 — LangGraph Fundamentals — nodes, edges, state and execution
+- [ ] Day 05 — LangGraph Workflows — conditional routing, memory and checkpointing
+- [ ] Day 06 — Agent SDKs — Google ADK, OpenAI Agents SDK overview and handoffs
+- [ ] Day 07 — Project Integration — testing, debugging, documentation and GitHub
+
+### Week 04 — RAG, Multi-Agent & MCP
+
+**Project:** Multi-Agent Knowledge Assistant
+
+- [ ] Day 01 — Embeddings — semantic search and cosine similarity
+- [ ] Day 02 — Vector Databases — Chroma, FAISS, indexing and metadata
+- [ ] Day 03 — RAG Architecture — document loading, chunking, retrieval and generation
+- [ ] Day 04 — Agentic RAG — citations and initial evaluation
+- [ ] Day 05 — Multi-Agent Systems — supervisor, specialized agents and orchestration
+- [ ] Day 06 — MCP & A2A — client/server, tools, resources and A2A introduction
+- [ ] Day 07 — Project Integration — testing and GitHub
+
+### Week 05 — Production AI Engineering
+
+**Project:** Industrial AI Intelligence Platform
+
+- [ ] Day 01 — FastAPI — REST endpoints, Swagger and request/response
+- [ ] Day 02 — Async Programming — AsyncIO, concurrency and streaming
+- [ ] Day 03 — Database Engineering — SQL, PostgreSQL, CRUD and persistent memory
+- [ ] Day 04 — Docker — images, containers, Dockerfile and Compose
+- [ ] Day 05 — Evaluation & LLMOps — pytest, RAG/agent evaluation and tracing
+- [ ] Day 06 — Security & Deployment — prompt injection, guardrails, authentication and introductory CI/CD
+- [ ] Day 07 — Portfolio & Interview — README, architecture, demo and technical interview
+
 ---
 
 ## 4. Project Summary
@@ -237,8 +276,12 @@ Provider: Google Gemini
 | Project                                  | Week  | Status      |
 | ---------------------------------------- | ----- | ----------- |
 | SimpleAgent                              | 01    | Completed   |
-| LLM Fundamentals                         | 02    | In progress |
-| Industrial Monitoring Multi-Agent System | 13–15 | Pending     |
+| LLM Fundamentals / LLM Engineering Assistant | 02 | Days 1–4 completed |
+| Industrial Fault Analyzer | 02 | Paused |
+| Industrial AI Diagnostic Agent | 03 | Planned |
+| Multi-Agent Knowledge Assistant | 04 | Planned |
+| Industrial AI Intelligence Platform | 05 | Planned |
+| Industrial Monitoring Multi-Agent System | 13–16 | Pending     |
 
 **Development environment:**
 
@@ -248,7 +291,7 @@ Provider: Google Gemini
 - pytest / pytest-cov
 - tiktoken
 
-**Current implementation scope:** Educational simulations of LLM token selection using predefined logits, plus real tokenization with tiktoken. Real LLM API integration is pending.
+**Current implementation scope:** Educational simulations of LLM token selection using predefined logits, plus real tokenization with tiktoken. Gemini API integration, conversation history and token usage completed; structured-output analyzer in progress.
 
 ---
 
@@ -259,7 +302,10 @@ Provider: Google Gemini
 - [x] Week 02 — Day 01 local commit
 - [x] Week 02 — Day 02 initial Git checkpoint (learner confirmed)
 - [ ] Verify previous commits on GitHub
-- [ ] Week 02 — Day 02 final commit and push
+- [x] Week 02 — Day 02 final commit and push (learner confirmed)
+- [x] Week 02 — Day 03 Git delivery (learner confirmed)
+- [x] Week 02 — Day 04 Git delivery (learner confirmed)
+- [ ] Roadmap V2.0 documentation commit and push
 
 **Repository branch:** `main`
 
@@ -267,11 +313,11 @@ Provider: Google Gemini
 
 ## 6. Session Handoff
 
-**Last completed lesson:** Week 02 — Day 02
+**Last completed lesson:** Week 02 — Day 04
 
-**Immediate action:** Commit and push the final Day 02 scripts and updated progress tracker.
+**Immediate action:** Update roadmap documentation; when training resumes, confirm analyzer.py constructor, implement build_prompt() and analyze(), then integrate main.py and test.
 
-**Next lesson:** Week 02 — Day 03 — Prompt Engineering
+**Next lesson:** Resume Week 02 — Day 05 — Structured Outputs & JSON
 
 **End-of-session checklist:**
 
@@ -282,4 +328,4 @@ Provider: Google Gemini
 - [ ] Specify the next lesson.
 - [ ] Commit and push changes.
 
-**Curriculum continuity:** The original 16-week roadmap remains unchanged.
+**Curriculum continuity:** Roadmap V2.0 approved; Weeks 1–2 unchanged, Weeks 3–5 prioritized for job readiness. Remote Git delivery has not been independently verified.
